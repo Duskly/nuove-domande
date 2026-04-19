@@ -530,6 +530,70 @@ const databaseDomande = [
         "answers": ["A. Tre", "B. Dieci", "C. Sette"],
         "corretta": "C. Sette"
     },
+
+    {
+        "text": "[articolo 27, comma 2, Legge 241/1990 e s.m.i.] La Commissione per l'accesso ai documenti amministrativi è nominata:",
+        "answers": [
+            "con un decreto del Presidente della Repubblica, previa consultazione con le regioni",
+            "con decreto del Presidente del Consiglio dei Ministri, sentito il Consiglio dei Ministri",
+            "con decreto del Ministero dell'Interno, previa consultazione con la Camera dei deputati"
+        ],
+        "corretta": "con decreto del Presidente del Consiglio dei Ministri, sentito il Consiglio dei Ministri"
+    },
+    {
+        "text": "Se per sopravvenuti motivi di pubblico interesse l'Amministrazione recede unilateralmente dagli accordi previsti dall'articolo 11 della legge 241/1990:",
+        "answers": [
+            "deve provvedere alla liquidazione di un indennizzo in relatione agli eventuali pregiudizi che si verificano a danno dei privati",
+            "non è mai tenuta a provvedere alla liquidazione di un indennizzo nei confronti dei privati",
+            "può essere obbligata dal giudice civile a rimborsare le spese sostenute dai privati coinvolti"
+        ],
+        "corretta": "deve provvedere alla liquidazione di un indennizzo in relatione agli eventuali pregiudizi che si verificano a danno dei privati"
+    },
+    {
+        "text": "COME SI POSSONO RIPARARE CLUSTER PERSI?",
+        "answers": [
+            "Utilizzando l'utilità di sistema \"Ripristino configurazione di sistema\"",
+            "Utilizzando l'utilità di sistema \"Scandisk\"",
+            "Utilizzando l'utilità di sistema \"Pulitura disco\""
+        ],
+        "corretta": "Utilizzando l'utilità di sistema \"Scandisk\""
+    },
+    {
+        "text": "IN UNA RETE LOCALE STATICA:",
+        "answers": [
+            "Ogni macchina decide in autonomia se trasmettere o meno",
+            "Viene utilizzata la tecnologia \"round-hood\"",
+            "Una macchina può trasmettere solo se è attivo il proprio turno"
+        ],
+        "corretta": "Una macchina può trasmettere solo se è attivo il proprio turno"
+    },
+    {
+        "text": "LE MEMORIE \"ROM\":",
+        "answers": [
+            "Sono diverse dalle memorie RAM, poiché non sono ad accesso casuale",
+            "Sono diverse dalle memorie RAM, poiché perdono il loro contenuto dopo un certo tempo",
+            "Hanno contenuti fissi, determinati al momento della fabbricazione"
+        ],
+        "corretta": "Hanno contenuti fissi, determinati al momento della fabbricazione"
+    },
+    {
+        "text": "IN UNA RETE PEER TO PEER:",
+        "answers": [
+            "Richiede la presenza continua di un amministratore di rete",
+            "Tutte le postazioni possono essere considerate client e server",
+            "Esiste un Server di dominio"
+        ],
+        "corretta": "Tutte le postazioni possono essere considerate client e server"
+    },
+    {
+        "text": "IL MODELLO CLIENT/SERVER DI UNA RETE INFORMATICA:",
+        "answers": [
+            "E' detta peer to peer",
+            "Non ha una gerarchia ben definita",
+            "Si basa su due livelli gerarchici: il server che fornisce una serie di servizi e i client"
+        ],
+        "corretta": "Si basa su due livelli gerarchici: il server che fornisce una serie di servizi e i client"
+    },
     {
         text: "'EFESTO' sta a 'dio del fuoco' come 'MARTE' sta a:",
         answers: ["'dio del vino'.", "'dio della guerra'.", "'dio del vento'."],
